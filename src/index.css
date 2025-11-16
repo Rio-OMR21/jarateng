@@ -1,0 +1,25 @@
+/* Tailwind imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mokoto font face */
+@font-face {
+  font-family: 'Mokoto';
+  src: url('/fonts/Mokoto.ttf') format('truetype'); /* Ensure correct path for Vite public folder */
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Dark mode and light mode defaults (optional, Tailwind handles most of it) */
+body {
+  @apply bg-background-light text-text-light; /* Default for light mode */
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    @apply bg-background-dark text-text-dark; /* Apply dark mode styling automatically */
+  }
+}
+
+
